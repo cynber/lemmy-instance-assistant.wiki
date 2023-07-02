@@ -1,11 +1,11 @@
-Lemmy post links are in this format: [https://lemmy.ca/post/634937](https://lemmy.ca/post/634937). When you view the post on a different instance, the link may look like this: [https://lemmy.world/post/79489](https://lemmy.world/post/79489). Currently, there doesn't seem to be a way to determine what the post link ID will be on your home instance, as there are no other identifiers or slugs in the links. 
+When you view the same post on different instances, the links may look like this: [https://lemmy.ca/post/634937](https://lemmy.ca/post/634937) vs. [https://lemmy.world/post/79489](https://lemmy.world/post/79489). Currently, there doesn't seem to be a way to determine what the post's URL will be on your home instance,
 
-Due to this, there is no way to link to the same post on your home instance. Instead, we can generate links to:
-* On your home instance, the page for the community you are currently viewing
-* On your home instance, the page for the community that the post was originally made to.
+Due to this, there is no way to link to the post on your home instance. Instead, we can generate links to community pages, such as:
+* The community you are currently viewing
+* The community that where the original post was made
 
-I chose to link the first option, since that's how you likely got to the post in the first place and can likely find the post again.
+I chose the first option, since that would make it easier to find the post again.
 
-**NOTE:** You may see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can do the same thing by clicking the little "Fediverse" icon under the post title. 
+**NOTE:** You may sometimes see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can get the same functionality by clicking the little "Fediverse" icon under the post title. 
 
-If post links become possible in a future Lemmy update, I will revisit this issue.
+If post links become possible in a future update, I will revisit this issue.

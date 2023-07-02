@@ -6,6 +6,6 @@ Due to this, there is no way to link to the post on your home instance. Instead,
 
 I chose the first option, since that would make it easier to find the post again.
 
-**NOTE:** You may sometimes see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can get the same functionality by clicking the little "Fediverse" icon under the post title. 
+**NOTE:** You may sometimes see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can get the same functionality by clicking the little "Fediverse" icon under the post title. For example, the button should show up on this page: [https://lemmy.world/post/79489](https://lemmy.world/post/79489).
 
 If post links become possible in a future update, I will revisit this issue.

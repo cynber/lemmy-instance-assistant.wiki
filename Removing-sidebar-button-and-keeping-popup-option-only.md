@@ -1,6 +1,6 @@
 Right now there are two ways to redirect to your home instance. You can either click the button in the Lemmy/Kbin sidebar, or you can use the button in the popup. 
 
-It is difficult to have the sidebar button load onto the page consistently. As I continue to test, I keep finding new issues with specific instances / communities. I am also expecting more issues as future Lemmy and Kbin updates come out. 
+It is difficult to have the sidebar button load onto the page consistently. As I continue to test, I keep finding new issues with specific instances / communities / settings where the button doesn't load, or it loads incorrectly. I am also expecting more issues as future Lemmy and Kbin updates come out. 
 
 As the popup offers the same functionality, it may be easier for me to remove the sidebar button entirely rather than deal with various DOM manipulation issues.
 

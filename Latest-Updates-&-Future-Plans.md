@@ -1,14 +1,15 @@
-## Latest Updates
-- Support added for Kbin instances
-- Added redirect functionality to popup & did redesigns
-- Refactored code to remove extra permissions and only request what is necessary
-- Added checks to prevent bad URL entry
-- Clarified instructions throughout
+## Changes:
+    - Added support for Kbin
+    - Fixed issue where button wouldn't load when navigating to a community within Lemmy (fix is only on Firefox version for now).    
+    - (NEW) Right-click context menu on Lemmy/Kbin community links to let you open them directly. You can test them out here: https://lemmy.ca/post/1282303. This is also only on Firefox for now.
+    - (NEW) Information and buttons added to "Community Not Found" error pages to let you fetch the community or open it elsewhere.
+    - Updates to sidebar button to state the current selected instance and provide more detailed instructions as a dropdownList
+    - Refactored the code to remove more unnecessary permissions.
+    - Another pile of bugfixes, UI improvements, and better wording for instructions.
 
-## Future Plans
-- Option to add your own instances to the popup, for those that have more than one home instance
-- Translations
-- Check if the instance is available on the home instance, and redirect to search page if not
-- Possibly adding something similar to Mastodon/Lemmy/Kbin link so users can install one extension instead of multiple
-- Developing chrome extension separately to get around compatibility issues
-- Potentially removing [sidebar button entirely](https://github.com/cynber/lemmy-instance-assistant/wiki/Removing-sidebar-button-and-keeping-popup-option-only)
+## Future Plans:
+    - Bringing over the new changes to Google Chrome. Since chrome requires Manifest 3, I still need to iron out some issues with the service workers. The missing features are all related to the background processes that are running on the Firefox version. 
+    - Setting up a proper Settings page to allow users to turn off features that they don't like
+    - Either fixing the options page, or removing it entirely
+    - Finishing the setup so that people can contribute translations / other languages to the extension.
+    - Adding an option to save your own instances to the popup, for those that have multiple home instances.

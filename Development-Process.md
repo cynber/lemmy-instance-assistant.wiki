@@ -1,13 +1,13 @@
 # Project Structure
 
-|-`build/`  --> Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.
-|-`src`     --> Contains extension related files
-   |- `_locales/` --> Contains translations for the extension (currently not used)
-   |- `img/`      --> Contains images used in the extension
-   |- `pages-options/`  --> Contains the options page for the extension
-   |- `pages-popup/`    --> Contains the popup page for the extension
-   |- `pages-settings/` --> Contains the settings page for the extension
-   |- `pages-sidebar/`  --> Contains the sidebar page for the extension
+> |-`build/`  --> Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.
+> |-`src`     --> Contains extension related files
+>    |- `_locales/` --> Contains translations for the extension (currently not used)
+>    |- `img/`      --> Contains images used in the extension
+>    |- `pages-options/`  --> Contains the options page for the extension
+>    |- `pages-popup/`    --> Contains the popup page for the extension
+>    |- `pages-settings/` --> Contains the settings page for the extension
+>    |- `pages-sidebar/`  --> Contains the sidebar page for the extension
 
 You should also see a number of manifest files in the root directory, which are specific to each browser. You should also see two sets of files for the background and content scripts. 
 

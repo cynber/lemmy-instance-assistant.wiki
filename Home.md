@@ -15,6 +15,7 @@ Welcome to the lemmy-instance-assistant wiki!
 # Future Plans:
   - Adding features from LemmyTools Userscript, with help from /u/howdy@thesimplecorner.org
   - Adding icons and simplifying the design, as the menus are getting very wordy
+  - Adding support for alternative home instances, such as Alexandrite ([14](https://github.com/cynber/lemmy-instance-assistant/issues/14))
   - Ability to have multiple 'home instances'. Initially, this may be done with the context menu.
   - Finishing the setup so that people can contribute translations / other languages to the extension.
   - Getting the extension on Opera (no immediate plans, but this would be good to have)

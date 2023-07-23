@@ -39,3 +39,10 @@ I chose the first option, since that would make it easier to find the post again
 You may sometimes see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can get the same functionality by clicking the little "Fediverse" icon under the post title. For example, the button should show up on this page: [https://lemmy.world/post/79489](https://lemmy.world/post/79489).
 
 If post links become possible in a future update, I will revisit this issue.
+
+<br/>
+
+# Credits
+* Icon from <a href="https://www.flaticon.com/free-icons/lemming" title="lemming icons">Lemming icons created by Freepik - Flaticon</a>
+* Copy icon from <a href="https://www.flaticon.com/free-icons/ui" title="ui icons">Ui icons created by Radhe Icon - Flaticon</a>
+* External link icon from <a href="https://www.flaticon.com/free-icons/external-link" title="external link icons">External link icons created by Bharat Icons - Flaticon</a>

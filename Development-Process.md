@@ -1,7 +1,7 @@
 # Project Structure
 
-* |-`build/`  --> Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.
-* |-`src`     --> Contains extension related files
+* `build/`  --> Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.
+* `src`     --> Contains extension related files
 *    |- `_locales/` --> Contains translations for the extension (currently not used)
 *    |- `img/`      --> Contains images used in the extension
 *    |- `pages-options/`  --> Contains the options page for the extension

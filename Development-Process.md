@@ -13,6 +13,7 @@ You should also see a number of manifest files in the root directory, which are 
 
 The build command will combine all of these files depending on the requirements of each browser. They will be renamed in a consistent format.
 
+<br/><br/>
 
 # Building
 
@@ -27,17 +28,21 @@ You can also run `sh build.sh -dev` to build a development version of the extens
 I recommend using the development version while testing, and then using the regular build command when you are ready to publish a new version.
 
 
+<br/><br/>
+
+
 # Testing
 
 The following features should be tested before publishing a new version:
 * TODO: Add testing instructions
 
 
-
+<br/><br/>
 
 # Theme / Consistency
 
 ## Colors
+```
   --color-bg-1: #1f1f1f;
   --color-bg-2: #252525;
   --color-bg-3: #111111;
@@ -54,6 +59,9 @@ The following features should be tested before publishing a new version:
   --color-btn-change: #571a1a;
   --color-btn-change-hover: #6b1a1a;
   --color-btn-change-active: #7f1a1a;
+```
+
+<br/><br/>
 
 # Other resources
 - [Firefox Extension Guide](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension)

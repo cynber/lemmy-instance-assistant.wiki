@@ -20,8 +20,7 @@ Currently there is a separate manifest file for each browser. However the main d
 
 This is also why there are two sets of background / content scripts. The scripts for Firefox and Safari use Manifest 2, while the scripts for Chrome and Edge use Manifest 3 (files with the `m3-` prefix).
 
-To build the extension, you can run the following command:
-`sh build.sh`
+To build the extension, you can run the following command: `sh build.sh`
 
 You can also run `sh build.sh -dev` to build a development version of the extension. This will have a different colored icon, and it will not delete the build folder after zipping. This should make it easier to test the extension while the live extension is installed. 
 

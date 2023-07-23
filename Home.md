@@ -1,6 +1,6 @@
 Welcome to the lemmy-instance-assistant wiki!
 
-# Latest Updates & Future Plans
+# Changelog & Future Plans
 
 ## Changes:
   - Added support for Kbin

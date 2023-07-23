@@ -1,5 +1,7 @@
 Welcome to the lemmy-instance-assistant wiki!
 
+<br/><br/><br/>
+
 # Changelog & Future Plans
 
 ## Changes:

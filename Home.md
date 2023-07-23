@@ -25,7 +25,7 @@ Welcome to the lemmy-instance-assistant wiki!
 
 # FAQ
 
-## Why can't I jump to the same post on my home instance?
+### Why can't I jump to the same post on my home instance?
 
 When you view the same post on different instances, the links may look like this: [https://lemmy.ca/post/634937](https://lemmy.ca/post/634937) vs. [https://lemmy.world/post/79489](https://lemmy.world/post/79489). Currently, there doesn't seem to be a way to determine what the post's URL will be on your home instance,
 

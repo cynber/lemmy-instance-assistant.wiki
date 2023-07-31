@@ -13,6 +13,7 @@ Welcome to the lemmy-instance-assistant wiki!
 <br/>
 
 # Future Plans:
+  - fix issue with communitynotfoundpage
   - Adding features from LemmyTools Userscript, with help from /u/howdy@thesimplecorner.org
   - Adding icons and simplifying the design, as the menus are getting very wordy
     - settings to limit onboarding / help instructions

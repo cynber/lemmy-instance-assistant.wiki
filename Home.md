@@ -14,7 +14,7 @@ Welcome to the lemmy-instance-assistant wiki!
 
 # Future Plans:
   - fix issue with communitynotfoundpage
-  - Adding features from LemmyTools Userscript, with help from /u/howdy@thesimplecorner.org
+  - Adding features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
   - Adding icons and simplifying the design, as the menus are getting very wordy
     - settings to limit onboarding / help instructions
   - Adding support for alternative front ends, such as Alexandrite ([14](https://github.com/cynber/lemmy-instance-assistant/issues/14))

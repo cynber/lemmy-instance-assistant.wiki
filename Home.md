@@ -45,6 +45,15 @@ If post links become possible in a future update, I will revisit this issue.
 <br/>
 
 # Credits
+
+## Other Projects
+* Features were pulled from LemmyTools with the help of howdy@thesimplecorner.org. It was originally created by howdy@thesimplecorner.org & @cwagner@lemmy.cwagner.me
+
+## Data
+* Community search is powered by lemmyverse.net
+* Content search is powered by search-lemmy.com
+
+## Images & Icons
 * Icon from <a href="https://www.flaticon.com/free-icons/lemming" title="lemming icons">Lemming icons created by Freepik - Flaticon</a>
 * Copy icon from <a href="https://www.flaticon.com/free-icons/ui" title="ui icons">Ui icons created by Radhe Icon - Flaticon</a>
 * External link icon from <a href="https://www.flaticon.com/free-icons/external-link" title="external link icons">External link icons created by Bharat Icons - Flaticon</a>

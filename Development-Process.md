@@ -23,26 +23,15 @@ The build command will combine all of these files, depending on the requirements
 
 <br/><br/>
 
-# Building
+# Build the project to run on your browser
 
-Currently there is a separate manifest file for each browser. However the main difference is that Firefox and Safari use Manifest 2, while Chrome and Edge use Manifest 3. This means that there are some differences in the APIs used in the manifest file, as well as how the background / content scripts are used.
-
-This is also why there are two sets of background / content scripts. The scripts for Firefox and Safari use Manifest 2, while the scripts for Chrome and Edge use Manifest 3 (files with the `m3-` prefix).
+Currently, there is a separate manifest file for each browser. The main difference is that Firefox and Safari use Manifest 2, while Chrome and Edge use Manifest 3. This means that there are some differences in the APIs used in the manifest and background files. The scripts for Firefox and Safari use Manifest 2, while the scripts for Chrome and Edge use Manifest 3 (files with the `m3-` prefix).
 
 To build the extension, you can run the following command: `sh build.sh`
 
-You can also run `sh build.sh -dev` to build a development version of the extension. This will have a different colored icon, and it will not delete the build folder after zipping. This should make it easier to test the extension while the live extension is installed. 
+You can also run `sh build.sh -dev` to build a development version of the extension. THIS IS THE RECOMMENDED COMMAND WHILE TESTING. This extension will have a different colored icon, and it will not delete the build folder after zipping. This should make it easier to test the extension while the live extension is also installed. 
 
 I recommend using the development version while testing, and then using the regular build command when you are ready to publish a new version.
-
-
-<br/><br/>
-
-
-# Testing
-
-The following features should be tested before publishing a new version:
-* TODO: Add testing instructions
 
 
 <br/><br/>
@@ -68,6 +57,27 @@ The following features should be tested before publishing a new version:
   --color-btn-change-hover: #6b1a1a;
   --color-btn-change-active: #7f1a1a;
 ```
+
+<br/><br/>
+
+# Testing
+
+The following features should be tested before publishing a new version:
+- sidebar buttons
+  - should show up on a Lemmy community
+    - regular Lemmy UI
+    - Alexandrite frontend
+    - Photon frontend
+  - should show up on a Kbin community
+  - should not show up when on home instance
+    - regular Lemmy UI
+    - Alexandrite Lemmy UI
+    - Photon Lemmy UI
+    - Kbin UI
+- 
+
+
+
 
 <br/><br/>
 

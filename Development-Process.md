@@ -110,7 +110,7 @@ The following features should be tested before publishing a new version:
   - [ ] Does NOT appear in foreign instance where you are signed in
   - [ ] Does appear in foreign instance without sign-in
 
-- Right-click context menu
+- Right-click context menu: https://lemmy.ca/post/1282303
   - [ ] Does appear for lemmy/kbin related links
   - [ ] Does function for lemmy/kbin related links
   - [ ] Does NOT appear on other links

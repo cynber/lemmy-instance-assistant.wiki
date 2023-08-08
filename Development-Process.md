@@ -1,17 +1,25 @@
 # Project Structure
 
 * `build/`: Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.
-* `src`: Contains extension related files
-*    |- `_locales/`: Contains translations for the extension (currently not used)
-*    |- `img/`: Contains images used in the extension
-*    |- `pages-options/`: Contains the options page for the extension
-*    |- `pages-popup/`: Contains the popup page for the extension
-*    |- `pages-settings/`: Contains the settings page for the extension
-*    |- `pages-sidebar/`: Contains the sidebar page for the extension
+* `src/`: directory for extension related content
+*    |- `_locales/`: directory for translations (currently not used)
+*    |- `img/`: directory for images used by the extension
+*    |- `pages-options/`: Contains the options page
+*    |- `pages-popup/`: Contains the popup page
+*    |- `pages-search/`: Contains the search page
+*    |- `pages-settings/`: Contains the settings page
+*    |- `pages-sidebar/`: Contains the sidebar page
+* `background.js`: script that runs in the background while extension is installed (this is the M2 version, used in Firefox & Safari)
+* `content-communityNotFound.js`: script that runs on the Lemmy community not found page
+* `content-general.js`: script that runs on specific lemmy/kbin pages
+* `content-sidebar.js`: script that adds a redirect button to the sidebar on Lemmy and Kbin communities
+* `m3-background.js`: script that runs in the background while extension is installed (this is the M3 version, used in Chrome, Edge, and Opera)
+* `styles.css`: these are the global styles, used by the various `pages-...` files above
+* `utils.js`: these are functions used by all the scripts above, containing many of the frequently used functions (ex. get/set settings values from storage, generating a redirect URL, checking the type of site the user is on, etc.)
 
-You should also see a number of manifest files in the root directory, which are specific to each browser. You should also see two sets of files for the background and content scripts. 
+You should also see a number of manifest files in the root directory, which are specific to each browser.
 
-The build command will combine all of these files depending on the requirements of each browser. They will be renamed in a consistent format.
+The build command will combine all of these files, depending on the requirements of each browser. They will be renamed in a consistent format.
 
 <br/><br/>
 

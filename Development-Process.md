@@ -63,19 +63,59 @@ I recommend using the development version while testing, and then using the regu
 # Testing
 
 The following features should be tested before publishing a new version:
-- sidebar buttons
-  - should show up on a Lemmy community
-    - regular Lemmy UI
-    - Alexandrite frontend
-    - Photon frontend
-  - should show up on a Kbin community
-  - should not show up when on home instance
-    - regular Lemmy UI
-    - Alexandrite Lemmy UI
-    - Photon Lemmy UI
-    - Kbin UI
-- 
 
+- first install
+  - [ ] should set default settings (check settings page)
+  - redirect buttons should not work
+    - [ ] redirect button in popup
+    - [ ] redirect button in community sidebar
+    - [ ] redirect button in browser sidebar
+  - once home instance is added, redirect button should still fail when run on home instance
+    - [ ] redirect button in popup
+    - [ ] redirect button in browser sidebar
+  - redirect button should work on foreign instance
+    - [ ] redirect button in popup
+    - [ ] redirect button in community sidebar
+    - [ ] redirect button in browser sidebar
+
+- community sidebar
+  - should show up on community pages
+    - [ ] regular Lemmy UI
+    - [ ] Alexandrite Lemmy UI
+    - [ ] Photon Lemmy UI
+    - [ ] regular Kbin UI
+  - should not show up when on home instance
+    - [ ] regular Lemmy UI
+    - [ ] Alexandrite Lemmy UI
+    - [ ] Photon Lemmy UI
+    - [ ] regular Kbin UI
+  - should include 'how to change' steps (unless disabled in settings)
+    - [ ] regular Lemmy UI
+    - [ ] Alexandrite Lemmy UI
+    - [ ] Photon Lemmy UI
+    - [ ] regular Kbin UI
+
+- Popup menu: TODO
+
+- Browser Sidebar menu: TODO
+
+- Community not found page: https://lemmy.ca/c/fakeCommunity@example.com
+  - [ ] sample idetifiers are rendered properly in help text
+  - [ ] search is triggered correctly (check text in search field for `!fakeCommunity@example.com`)
+  - [ ] 'Open community in foreign instance' works 
+  - [ ] 'Go to my home instance' works & home instance is listed correctly
+
+- Improved `/communities` page
+  - [ ] Does NOT appear in home instance
+  - [ ] Does NOT appear in foreign instance where you are signed in
+  - [ ] Does appear in foreign instance without sign-in
+
+- Right-click context menu
+  - [ ] Does appear for lemmy/kbin related links
+  - [ ] Does function for lemmy/kbin related links
+  - [ ] Does NOT appear on other links
+
+- Settings page: TODO
 
 
 

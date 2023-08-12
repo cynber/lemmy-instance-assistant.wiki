@@ -72,6 +72,7 @@ The following features should be tested before publishing a new version:
 
 - first install
   - [ ] should set default settings (check settings page)
+  - [ ] instance name should be unknown in popup & sidebar
   - redirect buttons should not work
     - [ ] redirect button in popup
     - [ ] redirect button in community sidebar
@@ -101,9 +102,29 @@ The following features should be tested before publishing a new version:
     - [ ] Photon Lemmy UI
     - [ ] regular Kbin UI
 
-- Popup menu: TODO
+- Popup menu:
+	- [ ] instance name appears correctly
+	- [ ] instance type appears correctly
+	- [ ] settings button works
+	- [ ] search bars work with enter AND click
+	- [ ] 'change my home instance'
+		- [ ] no input exits normally
+		- [ ] bad input rejected
+		- [ ] good input works
+	- [ ] type toggle works
+	- [ ] instance values copy as intended
 
-- Browser Sidebar menu: TODO
+- Browser Sidebar menu:
+	- [ ] instance name appears correctly
+	- [ ] instance type appears correctly
+	- [ ] settings button works
+	- [ ] search bars work with enter AND click
+	- [ ] 'change my home instance'
+		- [ ] no input exits normally
+		- [ ] bad input rejected
+		- [ ] good input works
+	- [ ] type toggle works
+	- [ ] instance values copy as intended
 
 - Community not found page: https://lemmy.ca/c/fakeCommunity@example.com
   - [ ] sample idetifiers are rendered properly in help text
@@ -121,9 +142,20 @@ The following features should be tested before publishing a new version:
   - [ ] Does function for lemmy/kbin related links
   - [ ] Does NOT appear on other links
 
-- Settings page: TODO
-
-
+- Settings page:
+	- Home Instance URL
+		- [ ] bad inputs rejected and alerted for home instance URL
+		- [ ] good inputs accepted and reflected in popup
+	- Home instance type
+		- [ ] toggle works, reflected in popup
+	- Instance List
+		- [ ] values accurately reflected in popup
+	- [ ] Hide Lemmy Sidebar works as intended
+	- Functionality
+		- [ ] TOGGLE buttons in community sidebar works
+		- [ ] TOGGLE community not found page works
+	- Misc
+		- [ ] Open search results on lemmyverse.net works
 
 <br/><br/>
 

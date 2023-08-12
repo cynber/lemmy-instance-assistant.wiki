@@ -2,7 +2,7 @@ Welcome to the lemmy-instance-assistant wiki!
 
 <br/>
 
-# Recent Updates:
+# Changes with v1.2.4:
   - search for communities through Lemmyverse.net or for posts through lemmy-search directly from the popup or sidebar
   - First feature pulled from LemmyTools! You now have the option to hide the Lemmy sidebar, so you have more room for posts (more LemmyTools features to come!)
   - Replaced non-functional 'subscribe' button on foreign `/communities` pages to make them useful (only when no account is signed in, so not to replace something functional)

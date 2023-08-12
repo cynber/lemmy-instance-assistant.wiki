@@ -3,25 +3,22 @@ Welcome to the lemmy-instance-assistant wiki!
 <br/>
 
 # Recent Updates:
-  - You can now customize the instance list to match which instances you actually use. This should be helpful for those that have accounts on different instances.
-  - Added a settings page so that you can turn off features that you don't want active
-  - Added buttons for helpful tools that let you explore Lemmy/Kbin communities (with lemmyverse.net), and search across Lemmy sites (with search-lemmy.com).
-  - Added a sidebar for those that prefer it (works on Firefox, Chrome & Opera; Edge doesn't have sidebars yet but the code is there)
-  - Fix for issues with the search trigger on the community not found page (thank-you to [whqwert](https://github.com/whqwert)!)
-  - Various bugfixes, small theme changes, and improved wording
+  - search for communities through Lemmyverse.net or for posts through lemmy-search directly from the popup
+  - First feature pulled from LemmyTools: option to hide the Lemmy sidebar, so you have more room for posts (more LemmyTools features to come!)
+  - Replaced non-functional 'subscribe' button on foreign `/communities` pages to make them useful
+  - Initial support for Alexandrite & Photon frontends. Test them here: 
+  - Fix for generated link on CommunityNotFound pages
+  - Biggest change was behind the scenes: Completely refactored the code to move repetitive functions to a utils.js file. Should be a lot easier for people to collaborate and to maintain
 
 <br/>
 
 # Future Plans:
-  - fix issue with communitynotfoundpage
-  - Adding features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
+  - Exploring a 'Reddit migrator' tool, similar to the mobile tool in Voyager, powered by lemmyverse.net
+  - Adding more features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
   - Adding icons and simplifying the design, as the menus are getting very wordy
     - settings to limit onboarding / help instructions
-  - Adding support for alternative front ends, such as Alexandrite ([14](https://github.com/cynber/lemmy-instance-assistant/issues/14))
-  - Ability to have multiple 'home instances'. Initially, this may be done with the context menu.
+  - Ability to have multiple 'home instances'
   - Finishing the setup so that people can contribute translations / other languages to the extension.
-  - Getting the extension on Opera (no immediate plans, but this would be good to have)
-  - Redirect any links with your home instance and /r/ to either /c/ or /m/ depending on settings
 
 <br/>
 

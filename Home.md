@@ -5,7 +5,7 @@ Welcome to the lemmy-instance-assistant wiki!
 # Recent Updates:
   - search for communities through Lemmyverse.net or for posts through lemmy-search directly from the popup or sidebar
   - First feature pulled from LemmyTools! You now have the option to hide the Lemmy sidebar, so you have more room for posts (more LemmyTools features to come!)
-  - Replaced non-functional 'subscribe' button on foreign `/communities` pages to make them useful
+  - Replaced non-functional 'subscribe' button on foreign `/communities` pages to make them useful (only when no account is signed in, so not to replace something functional)
   - Initial support for Alexandrite & Photon frontends. Test them here: 
   - Fix for generated link on CommunityNotFound pages
   - Biggest change was behind the scenes: Completely refactored the code to move repetitive functions to a utils.js file. Should be a lot easier for people to collaborate and to maintain

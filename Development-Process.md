@@ -1,3 +1,9 @@
+# Process
+
+Dev Branch  -->  Staging  --> Main
+
+If you fix a bug or implement a feature, please make your pull request to staging.
+
 # Project Structure
 
 * `build/`: Built files will appear here when you run the build command. You can test the extension by loading from this folder in to your browser.

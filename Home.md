@@ -18,6 +18,8 @@ Welcome to the lemmy-instance-assistant wiki!
 # Future Plans:
   - Exploring a 'Reddit migrator' tool, similar to the mobile tool in Voyager, powered by lemmyverse.net
   - Adding more features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
+  - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
+  - Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
   - Adding icons and simplifying the design, as the menus are getting very wordy
     - settings to limit onboarding / help instructions
   - Ability to have multiple 'home instances'

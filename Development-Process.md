@@ -87,10 +87,10 @@ The following features should be tested before publishing a new version:
 
 - community sidebar
   - should show up on community pages
-    - [ ] regular Lemmy UI
-    - [ ] Alexandrite Lemmy UI
-    - [ ] Photon Lemmy UI
-    - [ ] regular Kbin UI
+    - [ ] regular Lemmy UI      https://lemdro.id/c/lemdroid
+    - [ ] Alexandrite Lemmy UI  https://a.lemdro.id/lemdro.id/c/lemdroid
+    - [ ] Photon Lemmy UI       https://nu.lemdro.id/c/lemdroid
+    - [ ] regular Kbin UI       https://kbin.social/m/ubc
   - should not show up when on home instance
     - [ ] regular Lemmy UI
     - [ ] Alexandrite Lemmy UI

@@ -1,4 +1,4 @@
-# Process
+## Process
 
 Dev Branch  -->  Develop --> Main
 
@@ -29,7 +29,7 @@ The build command will combine all of these files, depending on the requirements
 
 <br/><br/>
 
-# Build the project to run on your browser
+## Build the project to run on your browser
 
 Currently, there is a separate manifest file for each browser. The main difference is that Firefox and Safari use Manifest 2, while Chrome and Edge use Manifest 3. This means that there are some differences in the APIs used in the manifest and background files. The scripts for Firefox and Safari use Manifest 2, while the scripts for Chrome and Edge use Manifest 3 (files with the `m3-` prefix).
 
@@ -42,9 +42,9 @@ I recommend using the development version while testing, and then using the regu
 
 <br/><br/>
 
-# Styling
+## Styling
 
-## Colors
+### Colors
 ```
   --color-bg-1: #1f1f1f;
   --color-bg-2: #252525;
@@ -66,7 +66,7 @@ I recommend using the development version while testing, and then using the regu
 
 <br/><br/>
 
-# Testing
+## Testing
 
 The following features are tested before publishing a new version:
 

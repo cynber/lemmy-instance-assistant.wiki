@@ -42,7 +42,7 @@ I recommend using the development version while testing, and then using the regu
 
 <br/><br/>
 
-# Theme / Consistency
+# Styling
 
 ## Colors
 ```
@@ -68,7 +68,7 @@ I recommend using the development version while testing, and then using the regu
 
 # Testing
 
-The following features should be tested before publishing a new version:
+The following features are tested before publishing a new version:
 
 - first install
   - [ ] should set default settings (check settings page)

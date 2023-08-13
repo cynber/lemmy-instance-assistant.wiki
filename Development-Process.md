@@ -1,8 +1,8 @@
 # Process
 
-Dev Branch  -->  Staging  --> Main
+Dev Branch  -->  Develop --> Main
 
-If you fix a bug or implement a feature, please make your pull request to staging.
+If you fix a bug or implement a feature, please make your pull request to develop.
 
 # Project Structure
 

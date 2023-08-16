@@ -16,6 +16,10 @@ Welcome to the lemmy-instance-assistant wiki!
 <br/>
 
 # Future Plans:
+
+For the most up to date information, see the [issues](https://github.com/cynber/lemmy-instance-assistant/issues) or the [project road map](https://github.com/users/cynber/projects/1)
+
+
   - Exploring a 'Reddit migrator' tool, similar to the mobile tool in Voyager, powered by lemmyverse.net
   - Adding more features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
   - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!

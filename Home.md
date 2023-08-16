@@ -19,11 +19,6 @@ Welcome to the lemmy-instance-assistant wiki!
 
 For the most up to date information, see the [issues](https://github.com/cynber/lemmy-instance-assistant/issues) or the [project road map](https://github.com/users/cynber/projects/1)
 
-As new features are discussed, they usually fall under 3 categories
-- related to cross instance functionality: These are features that are better served by a browser extension as settings/abilities need to extend past any particular instance
-- should be in Lemmy core, but isn't being implemented in the next 4 months
-- should be in Lemmy core, and will not be worked on for this extension
-
 Cool new updates being discussed
 - opening posts in home instance
 - When not on lemmy/kbin site, ability to "post to lemmy/Kbin" or to check if a link has already been posted
@@ -34,6 +29,15 @@ Cool new updates being discussed
 <br/>
 
 # FAQ
+
+### What features are going to be implemented?
+
+As new features are discussed, they usually fall under 3 categories
+- related to cross instance functionality: These are features that are better served by a browser extension as settings/abilities need to extend past any particular instance
+- should be in Lemmy/Kbin core, but isn't being implemented in the next 4 months
+- should be in Lemmy/Kbin core, and will not be worked on for this extension
+
+While we will look at most issues, some issues are better left to be implemented in core. As Lemmy and Kbin are open source projects, you are able to request features directly.
 
 ### Why can't I jump to the same post on my home instance?
 

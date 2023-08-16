@@ -19,15 +19,17 @@ Welcome to the lemmy-instance-assistant wiki!
 
 For the most up to date information, see the [issues](https://github.com/cynber/lemmy-instance-assistant/issues) or the [project road map](https://github.com/users/cynber/projects/1)
 
+As new features are discussed, they usually fall under 3 categories
+- related to cross instance functionality: These are features that are better served by a browser extension as settings/abilities need to extend past any particular instance
+- should be in Lemmy core, but isn't being implemented in the next 4 months
+- should be in Lemmy core, and will not be worked on for this extension
 
-  - Exploring a 'Reddit migrator' tool, similar to the mobile tool in Voyager, powered by lemmyverse.net
-  - Adding more features from [LemmyTools Userscript](https://github.com/howdy-tsc/LemmyTools), with help from /u/howdy@thesimplecorner.org
-  - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
-  - Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
-  - Adding icons and simplifying the design, as the menus are getting very wordy
-    - settings to limit onboarding / help instructions
-  - Ability to have multiple 'home instances'
-  - Finishing the setup so that people can contribute translations / other languages to the extension.
+Cool new updates being discussed
+- opening posts in home instance
+- When not on lemmy/kbin site, ability to "post to lemmy/Kbin" or to check if a link has already been posted
+- Reddit migrator tool, similar to mobile site tool in Voyager frontend
+- Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
+- Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
 
 <br/>
 

@@ -41,7 +41,9 @@ While we will look at most issues, some issues are better left to be implemented
 
 ### Potential risks with "Open Posts"
 
-This is a great feature that will find any posts on Lemmy that are about the webpage you are on. If someone made a post with that same URL, or if they linked the webpage in the post somewhere, this feature will find it. I encourage you to use this button! However, you should keep the following in mind: In order for this feature to work, it needs to send an API request to your home instance with the URL you want to search for. 
+This is a great feature that will find any posts on Lemmy that are about the webpage you are on. If someone made a post with that same URL, or if they linked the webpage in the post somewhere, this feature will find it. I encourage you to use this button! However, you should keep the following in mind: 
+
+**In order for this feature to work, it needs to send an API request to your home instance with the URL you want to search for.** 
 
 This URL will be sent over the internet, and the API request may be logged by your home instance. This can be a problem if there is any sensitive information in the URL (ex. if you are on a banking site with awful security). This can also be a problem if you don't want your home instance to tie that URL to your IP address.
 

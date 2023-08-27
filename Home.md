@@ -9,6 +9,10 @@ Welcome to the lemmy-instance-assistant wiki!
 
 <br/>
 
+---
+
+<br/>
+
 # Future Plans:
 
 For the most up to date information, see the [issues](https://github.com/cynber/lemmy-instance-assistant/issues) or the [project road map](https://github.com/users/cynber/projects/1)
@@ -19,6 +23,10 @@ Cool new updates being discussed
 - Reddit migrator tool, similar to mobile site tool in Voyager frontend
 - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
 - Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
+
+<br/>
+
+---
 
 <br/>
 
@@ -33,7 +41,6 @@ As new features are discussed, they usually fall under 3 categories
 
 While we will look at most issues, some issues are better left to be implemented in core. As Lemmy and Kbin are open source projects, you are able to request features directly.
 
----
 ---
 
 ### Potential privacy/security risks with "Open Posts"

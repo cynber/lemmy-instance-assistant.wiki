@@ -1,11 +1,19 @@
 # Changes with v1.2.5:
-  - **Redirect posts to your home instance!**: This is an important feature for me because this little annoyance was part of why I set out to create the extension in the first place. Thanks to [some help from ](https://lemmy.ca/comment/2259794) 
-  - **Posts related to this webpage**
+  - **Redirect posts to your home instance!**: Post pages now have a redirect button that will try^1 to take you to the same post on your home instance.
+  - **Posts related to this webpage** buttons in the extension popup
     - **Make a post**: This will pull the metadata from the page you are on and then open the post page in a new tab, autofilling in the **title** and **URL**. All you need to do is pick the community and hit 'Create'
     - **Open Posts**: This will check for any posts with the same URL, either as a link post or when the URL is in the post body. It will then open the post(s), but not before asking you when there are many posts. ([see note on why it doesn't count automatically](https://github.com/cynber/lemmy-instance-assistant/wiki#potential-risks-with-open-posts))
   - **Post an image**: You can now right-click on an image, anywhere on the web, and hit "Post this image". It will open a new tab and autofill the **title**, **image link**, and add the URL to the **body** as "Source: url".
+  - Reorganizing popup:
+    - I fixed the issue where the popup would still display a button after removing all instances from the list.
+    - The number of default instances in the popup was reduced to 4
+  - General styling changes, wording improvements, and bugfixes
 
 <br/>
+
+1) This is an important feature to me because this little annoyance was part of why I set out to create the extension in the first place. Thanks to [some help from @zero_gravitas](https://lemmy.ca/comment/2259794), I was able to use the Lemmy API to grab the post details, and then run a search for it on your home instance. While most posts should only bring one result, there is a chance that there are multiple posts by the same user, in the same community, with the same title. If this is an issue, I'll make this search more specific.
+
+
 
 ---
 

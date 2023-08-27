@@ -33,6 +33,9 @@ As new features are discussed, they usually fall under 3 categories
 
 While we will look at most issues, some issues are better left to be implemented in core. As Lemmy and Kbin are open source projects, you are able to request features directly.
 
+---
+---
+
 ### Potential privacy/security risks with "Open Posts"
 
 This is a great feature that will find any posts on Lemmy that are about the webpage you are on. If someone made a post with that same URL, or if they linked the webpage in the post somewhere, this feature will find it. I encourage you to use this button! However, you should keep the following in mind: In order for this feature to work, it needs to send an API request to your home instance with the URL you want to search for. 

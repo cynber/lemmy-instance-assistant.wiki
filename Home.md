@@ -33,20 +33,20 @@ As new features are discussed, they usually fall under 3 categories
 
 While we will look at most issues, some issues are better left to be implemented in core. As Lemmy and Kbin are open source projects, you are able to request features directly.
 
-### Why can't I jump to the same post on my home instance?
+### Potential privacy/security risks with "Open Posts"
 
-When you view the same post on different instances, the links may look like this: [https://lemmy.ca/post/634937](https://lemmy.ca/post/634937) vs. [https://lemmy.world/post/79489](https://lemmy.world/post/79489). Currently, there doesn't seem to be a way to determine what the post's URL will be on your home instance,
+This is a great feature that will find any posts on Lemmy that are about the webpage you are on. If someone made a post with that same URL, or if they linked the webpage in the post somewhere, this feature will find it. I encourage you to use this button! However, you should keep the following in mind: In order for this feature to work, it needs to send an API request to your home instance with the URL you want to search for. 
 
-Due to this, there is no way to link to the post on your home instance. Instead, we can generate links to community pages, such as:
-* The community you are currently viewing
-* The community that where the original post was made
+This URL will be sent over the internet, and the API request may be logged by your home instance. This can be a problem if there is any sensitive information in the URL (ex. if you are on a banking site with awful security). This can also be a problem if you don't want your home instance to tie that URL to your IP address.
 
-I chose the first option, since that would make it easier to find the post again.
+No other account details or personal information is sent in the API request, and there is little risk with most websites. From what I can tell, instance admins don't even keep logs for long, and the logs are only used to deal with spam/DDOS. If your home instance is not trustworthy, I'd recommend you move to another instance. I've included this warning because it was the only risk that came to mind, but other websites, browser extensions, or apps may not do that.
 
-### Did you spot a button to "Open post in my home instance"?
-You may sometimes see a button to "Open post in my home instance". This should only show up when the original post was on your home instance. You can get the same functionality by clicking the little "Fediverse" icon under the post title. For example, the button should show up on this page: [https://lemmy.world/post/79489](https://lemmy.world/post/79489).
+**NOTE on automatic searches:**
 
-If post links become possible in a future update, I will revisit this issue.
+I initially made it so that the extension would automatically search for the posts when you opened the popup, and so you would be greeted with a friendly "We found X posts about this page." when you opened the extension. I ultimately removed the feature after considering the potential issues. At this time, there are no plans to have an indicator that automatically searches pages to see if content has been posted.
+
+We may look into allowing users to whitelist websites as needed, if this is a requested feature.
+
 
 <br/>
 

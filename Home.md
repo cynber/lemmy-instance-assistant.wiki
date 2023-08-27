@@ -24,11 +24,10 @@
 For the most up to date information, see the [issues](https://github.com/cynber/lemmy-instance-assistant/issues) or the [project road map](https://github.com/users/cynber/projects/1)
 
 Cool new updates being discussed
-- opening posts in home instance
-- When not on lemmy/kbin site, ability to "post to lemmy/Kbin" or to check if a link has already been posted
 - Reddit migrator tool, similar to mobile site tool in Voyager frontend
 - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
 - Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
+- Account switcher & ability to save login info to extension
 
 <br/>
 

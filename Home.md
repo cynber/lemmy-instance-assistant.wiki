@@ -1,5 +1,5 @@
 # Changes with v1.2.5:
-  - **Redirect posts to your home instance!**: Post pages now have a redirect button that will try to take you to the same post on your home instance(1)
+  - **Redirect posts to your home instance!**: Post pages now have a redirect button that find the same post on your home instance(1)
   - **Posts related to this webpage** buttons in the extension popup
     - **Make a post**: This will pull the metadata from the page you are on and then open the post page in a new tab, autofilling in the **title** and **URL**. All you need to do is pick the community and hit 'Create'
     - **Open Posts**: This will check for any posts with the same URL, either as a link post or when the URL is in the post body. It will then open the post(s), but not before asking you when there are many posts. ([see note on why it doesn't count automatically](https://github.com/cynber/lemmy-instance-assistant/wiki#potential-risks-with-open-posts))

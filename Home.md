@@ -1,7 +1,9 @@
 # Changes with v1.2.5:
-  - **Find posts about the page you are 
-  - **Find posts about a webpage**: If you click on the extension icon on any webpage, you will see a "We found X posts about this page" message. The extension runs a search on your home instance for the URL
-  - **Post to Lemmy/Kbin**: Click on the extension icon on any webpage and you will find a 
+  - **Redirect posts to your home instance!**: This is an important feature for me because this little annoyance was part of why I set out to create the extension in the first place. Thanks to [some help from ](https://lemmy.ca/comment/2259794) 
+  - **Posts related to this webpage**
+    - **Make a post**: This will pull the metadata from the page you are on and then open the post page in a new tab, autofilling in the **title** and **URL**. All you need to do is pick the community and hit 'Create'
+    - **Open Posts**: This will check for any posts with the same URL, either as a link post or when the URL is in the post body. It will then open the post(s), but not before asking you when there are many posts. ([see note on why it doesn't count automatically](https://github.com/cynber/lemmy-instance-assistant/wiki#potential-risks-with-open-posts))
+  - **Post an image**: You can now right-click on an image, anywhere on the web, and hit "Post this image". It will open a new tab and autofill the **title**, **image link**, and add the URL to the **body** as "Source: url".
 
 <br/>
 

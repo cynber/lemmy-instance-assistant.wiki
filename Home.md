@@ -1,7 +1,3 @@
-Welcome to the lemmy-instance-assistant wiki!
-
-<br/>
-
 # Changes with v1.2.5:
   - **Find posts about the page you are 
   - **Find posts about a webpage**: If you click on the extension icon on any webpage, you will see a "We found X posts about this page" message. The extension runs a search on your home instance for the URL

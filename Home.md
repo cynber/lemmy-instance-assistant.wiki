@@ -45,13 +45,13 @@ This is a great feature that will find any posts on Lemmy that are about the web
 
 #### *In order for this feature to work, it needs to send an API request to your home instance with the URL you want to search for.*
 
-This URL will be sent over the internet, and the API request may be logged by your home instance. This can be a problem if there is any sensitive information in the URL (ex. if you are on a banking site with awful security). This can also be a problem if you don't want your home instance to tie that URL to your IP address.
+- This URL will be sent over the internet, and the API request may be logged by your home instance. This can be a problem if there is any sensitive information in the URL (ex. if you are on a banking site with awful security). This can also be a problem if you don't want your home instance to tie that URL to your IP address.
 
-No other account details or personal information is sent in the API request, and there is little risk with most websites. From what I can tell, instance admins don't even keep logs for long, and the logs are only used to deal with spam/DDOS. If your home instance is not trustworthy, I'd recommend you move to another instance. I've included this warning because it was the only risk that came to mind, but other websites, browser extensions, or apps may not do that.
+- No other account details or personal information is sent in the API request, and there is little risk with most websites. From what I can tell, instance admins don't even keep logs for long, and the logs are only used to deal with spam/DDOS. If your home instance is not trustworthy, I'd recommend you move to another instance. I've included this warning because it was the only risk that came to mind, but other websites, browser extensions, or apps may not do that.
 
-**NOTE on automatic searches:**
+#### *NOTE on automatic searches:*
 
-I initially made it so that the extension would automatically search for the posts when you opened the popup, and so you would be greeted with a friendly "We found X posts about this page." when you opened the extension. I ultimately removed the feature after considering the potential issues. At this time, there are no plans to have an indicator that automatically searches pages to see if content has been posted.
+- I initially made it so that the extension would automatically search for the posts when you opened the popup, and so you would be greeted with a friendly "We found X posts about this page." when you opened the extension. I ultimately **removed** the feature after considering the potential issues. At this time, there are no plans to have an indicator that automatically searches pages to see if content has been posted.
 
 We may look into allowing users to whitelist websites as needed, if this is a requested feature.
 

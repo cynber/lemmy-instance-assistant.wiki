@@ -71,12 +71,14 @@ I recommend using the development version while testing, and then using the regu
 The following features are tested before publishing a new version:
 
 - first install
+  - [ ] NO INSTANCE warning should appear in popup & sidebar
   - [ ] should set default settings (check settings page)
   - [ ] instance name should be unknown in popup & sidebar
   - redirect buttons should not work
     - [ ] redirect button in popup
     - [ ] redirect button in community sidebar
     - [ ] redirect button in browser sidebar
+
   - once home instance is added, redirect button should still fail when run on home instance
     - [ ] redirect button in popup
     - [ ] redirect button in browser sidebar

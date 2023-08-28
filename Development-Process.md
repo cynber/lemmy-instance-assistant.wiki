@@ -42,6 +42,14 @@ I recommend using the development version while testing, and then using the regu
 
 <br/><br/>
 
+## Tips
+
+**How to add a new setting:**
+
+See this commit: https://github.com/cynber/lemmy-instance-assistant/commit/b99576598da0653b5d3af493f9b8e46e7e01b360
+
+You will need to add the setting code to a number of places. The `settings.html` & `settings.js` files are specific to the settings page, where the user can modify the settings. The other files are places where default settings are stored for resets, initialization, and error handling.
+
 ## Styling
 
 ### Colors

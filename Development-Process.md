@@ -50,6 +50,14 @@ See this commit: https://github.com/cynber/lemmy-instance-assistant/commit/b9957
 
 You will need to add the setting code to a number of places. The `settings.html` & `settings.js` files are specific to the settings page, where the user can modify the settings. The other files are places where default settings are stored for resets, initialization, and error handling.
 
+
+
+
+
+
+<br/><br/>
+
+
 ## Styling
 
 ### Colors

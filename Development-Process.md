@@ -177,6 +177,7 @@ The following features are tested before publishing a new version:
 		- [ ] Open search results on lemmyverse.net works
 
 - Post to Lemmy
+
 | Site | Type | Status |
 |-|-|-|
 | [Arstechnica](https://arstechnica.com/tech-policy/2023/05/mastodon-fixes-confusing-sign-up-process-to-attract-users-fleeing-twitter/) | News | Working |

@@ -191,8 +191,10 @@ The following features are tested before publishing a new version:
   - [ ] Other tests
     - [YouTube (Real Grumpy Cat)](https://www.youtube.com/watch?v=INscMGmhmX4)
     - [Twitch](https://www.twitch.tv/videos/1053065186?collection=OFzLL7vJYBbfiw)
+    - [Vimeo](https://vimeo.com/channels/bestofstaffpicks): None linked, pick one
     - [Amazon Product](https://www.amazon.ca/): No specific product linked, please pick one to test
     - [Stack Overflow](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)
+    - [Imgur](https://imgur.com/gallery/seUsnkl)
     - [Instagram Account](https://www.instagram.com/world_record_egg/)
     - [Instagram Post](https://www.instagram.com/p/BsOGulcndj-/)
   - [ ] Test with Fediverse

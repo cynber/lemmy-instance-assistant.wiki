@@ -191,7 +191,7 @@ The following features are tested before publishing a new version:
 | [YouTube (Real Grumpy Cat)](https://www.youtube.com/watch?v=INscMGmhmX4) | Video | Working, could be improved |
 | [Twitch](https://www.twitch.tv/videos/1053065186?collection=OFzLL7vJYBbfiw) | Video | Working, could be improved |
 | [Vimeo](https://vimeo.com/channels/bestofstaffpicks): None linked, pick one | Video | Working, could be improved |
-| [Amazon Product](https://www.amazon.ca/): No specific product linked, please pick one to test | Shopping | Working |
+| [Amazon Product](https://www.amazon.ca/):  None linked, pick one | Shopping | Working |
 | [Stack Overflow](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array) | Social | Working, could be improved |
 | [Imgur](https://imgur.com/gallery/seUsnkl) | Images | Working, could be improved |
 | [Instagram Account](https://www.instagram.com/world_record_egg/) | Social | Working, could be improved |

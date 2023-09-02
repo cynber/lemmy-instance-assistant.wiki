@@ -176,6 +176,29 @@ The following features are tested before publishing a new version:
 	- Misc
 		- [ ] Open search results on lemmyverse.net works
 
+- Post to Lemmy
+  - [ ] Test with some News:
+    - [Arstechnica](https://arstechnica.com/tech-policy/2023/05/mastodon-fixes-confusing-sign-up-process-to-attract-users-fleeing-twitter/)
+    - [Reuters](https://www.reuters.com/technology/mastodon-what-is-social-network-hailed-twitter-alternative-2022-11-07/)
+    - [BBC](https://www.bbc.com/rd/blog/2023-07-mastodon-distributed-decentralised-fediverse-activitypub)
+    - [CBC](https://www.cbc.ca/news/business/twitter-journalist-suspend-1.6688110)
+    - [Toronto Star](https://www.thestar.com/opinion/contributors/why-the-cbc-should-quit-twitter-and-run-its-own-mastodon-server/article_fbb839ff-75c9-56e0-968e-5b639233f0eb.html)
+    - [The Tyee](https://thetyee.ca/Analysis/2022/11/10/CBC-Should-Start-Own-Mastodon-Server/)
+    - [WashingtonPost](https://www.washingtonpost.com/technology/2022/12/17/how-to-join-mastodon/)
+  - [ ] Test with some Blogs/Publishing Platforms
+    - [Medium](https://washpost.engineering/heres-how-the-washington-post-verified-its-journalists-on-mastodon-7b5dbc96985c)
+    - [Substack](https://www.staygrounded.online/p/a-simple-guide-to-mastodon-and-the)
+  - [ ] Other tests
+    - [YouTube (Real Grumpy Cat)](https://www.youtube.com/watch?v=INscMGmhmX4)
+    - [Twitch](https://www.twitch.tv/videos/1053065186?collection=OFzLL7vJYBbfiw)
+    - [Amazon Product](https://www.amazon.ca/): No specific product linked, please pick one to test
+    - [Stack Overflow](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)
+    - [Instagram Account](https://www.instagram.com/world_record_egg/)
+    - [Instagram Post](https://www.instagram.com/p/BsOGulcndj-/)
+  - [ ] Test with Fediverse
+    - [Mastodon Post](https://mstdn.ca/@chad/109422381685580054)  (needs work)
+
+
 <br/><br/>
 
 # Other resources

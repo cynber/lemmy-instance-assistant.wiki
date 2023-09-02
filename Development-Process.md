@@ -177,28 +177,25 @@ The following features are tested before publishing a new version:
 		- [ ] Open search results on lemmyverse.net works
 
 - Post to Lemmy
-  - [ ] Test with some News:
-    - [Arstechnica](https://arstechnica.com/tech-policy/2023/05/mastodon-fixes-confusing-sign-up-process-to-attract-users-fleeing-twitter/)
-    - [Reuters](https://www.reuters.com/technology/mastodon-what-is-social-network-hailed-twitter-alternative-2022-11-07/)
-    - [BBC](https://www.bbc.com/rd/blog/2023-07-mastodon-distributed-decentralised-fediverse-activitypub)
-    - [CBC](https://www.cbc.ca/news/business/twitter-journalist-suspend-1.6688110)
-    - [Toronto Star](https://www.thestar.com/opinion/contributors/why-the-cbc-should-quit-twitter-and-run-its-own-mastodon-server/article_fbb839ff-75c9-56e0-968e-5b639233f0eb.html)
-    - [The Tyee](https://thetyee.ca/Analysis/2022/11/10/CBC-Should-Start-Own-Mastodon-Server/)
-    - [WashingtonPost](https://www.washingtonpost.com/technology/2022/12/17/how-to-join-mastodon/)
-  - [ ] Test with some Blogs/Publishing Platforms
-    - [Medium](https://washpost.engineering/heres-how-the-washington-post-verified-its-journalists-on-mastodon-7b5dbc96985c)
-    - [Substack](https://www.staygrounded.online/p/a-simple-guide-to-mastodon-and-the)
-  - [ ] Other tests
-    - [YouTube (Real Grumpy Cat)](https://www.youtube.com/watch?v=INscMGmhmX4)
-    - [Twitch](https://www.twitch.tv/videos/1053065186?collection=OFzLL7vJYBbfiw)
-    - [Vimeo](https://vimeo.com/channels/bestofstaffpicks): None linked, pick one
-    - [Amazon Product](https://www.amazon.ca/): No specific product linked, please pick one to test
-    - [Stack Overflow](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)
-    - [Imgur](https://imgur.com/gallery/seUsnkl)
-    - [Instagram Account](https://www.instagram.com/world_record_egg/)
-    - [Instagram Post](https://www.instagram.com/p/BsOGulcndj-/)
-  - [ ] Test with Fediverse
-    - [Mastodon Post](https://mstdn.ca/@chad/109422381685580054)  (needs work)
+| Site | Type | Status |
+|-|-|-|
+| [Arstechnica](https://arstechnica.com/tech-policy/2023/05/mastodon-fixes-confusing-sign-up-process-to-attract-users-fleeing-twitter/) | News | Working |
+| [Reuters](https://www.reuters.com/technology/mastodon-what-is-social-network-hailed-twitter-alternative-2022-11-07/) | News | Working |
+| [BBC](https://www.bbc.com/rd/blog/2023-07-mastodon-distributed-decentralised-fediverse-activitypub) | News | Working |
+| [CBC](https://www.cbc.ca/news/business/twitter-journalist-suspend-1.6688110) | News | Working |
+| [Toronto Star](https://www.thestar.com/opinion/contributors/why-the-cbc-should-quit-twitter-and-run-its-own-mastodon-server/article_fbb839ff-75c9-56e0-968e-5b639233f0eb.html) | News | Working |
+| [WashingtonPost](https://www.washingtonpost.com/technology/2022/12/17/how-to-join-mastodon/) | News | Working |
+| [Medium](https://washpost.engineering/heres-how-the-washington-post-verified-its-journalists-on-mastodon-7b5dbc96985c) | Articles | Working |
+| [Substack](https://www.staygrounded.online/p/a-simple-guide-to-mastodon-and-the) | Articles | Working |
+| [YouTube (Real Grumpy Cat)](https://www.youtube.com/watch?v=INscMGmhmX4) | Video | Working, could be improved |
+| [Twitch](https://www.twitch.tv/videos/1053065186?collection=OFzLL7vJYBbfiw) | Video | Working, could be improved |
+| [Vimeo](https://vimeo.com/channels/bestofstaffpicks): None linked, pick one | Video | Working, could be improved |
+| [Amazon Product](https://www.amazon.ca/): No specific product linked, please pick one to test | Shopping | Working |
+| [Stack Overflow](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array) | Social | Working, could be improved |
+| [Imgur](https://imgur.com/gallery/seUsnkl) | Images | Working, could be improved |
+| [Instagram Account](https://www.instagram.com/world_record_egg/) | Social | Working, could be improved |
+| [Instagram Post](https://www.instagram.com/p/BsOGulcndj-/) | Social | Working |
+| [Mastodon Post](https://mstdn.ca/@chad/109422381685580054) | Social, Fediverse | Working, could be improved |
 
 
 <br/><br/>

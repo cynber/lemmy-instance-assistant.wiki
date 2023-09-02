@@ -157,6 +157,7 @@ The following features are tested before publishing a new version:
 
 - Right-click context menu: https://lemmy.ca/post/1282303
   - [ ] Does appear for lemmy/kbin related links
+  - [ ] Does appear and work for image posts
   - [ ] Does function for lemmy/kbin related links
   - [ ] Does NOT appear on other links
 

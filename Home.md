@@ -1,13 +1,15 @@
 # Changes with v1.2.5:
-  - **Redirect posts to your home instance!**: Post pages now have a redirect button that will find the same post on your home instance(1)
-  - **Posts related to this webpage** buttons in the extension popup
-    - **Make a post**: This will pull the metadata from the page you are on and then open the post page in a new tab, autofilling in the **title** and **URL**. All you need to do is pick the community and hit 'Create'
-    - **Open Posts**: This will check for any posts with the same URL, either as a link post or when the URL is in the post body. It will then open the post(s), but not before asking you when there are many posts. ([see note on why it doesn't count automatically](https://github.com/cynber/lemmy-instance-assistant/wiki#potential-risks-with-open-posts))
-  - **Post an image**: You can now right-click on an image, anywhere on the web, and hit "Post this image". It will open a new tab and autofill the **title**, **image link**, and add the URL to the **body** as "Source: url".
-  - Reorganizing popup:
+- **Redirect posts to your home instance!**: Post pages now have a redirect button that will find the same post on your home instance(1)
+- **Posts related to this webpage** buttons in the extension popup
+  - **Make a post**: You can now create a post from any webpage! Click the 'Make a Post' button in the extension popup or sidebar to generate a draft post with autofilled title, URL, and body contents. Afterwards, just select a community and hit post. (This currently works for both Lemmy & Kbin, but custom frontends are untested while they develop). Try it here: https://lemmy.ca/post/4478560
+  - **Open Posts**: This will find any posts about the webpage/article/video that you are looking at. Use it to see if something has already been posted, or to find related discussions about it. When there are multiple posts, it will ask before opening them all. ([see note on why it doesn't count automatically](https://github.com/cynber/lemmy-instance-assistant/wiki#potential-risks-with-open-posts))
+- **Post an image**: You can now right-click on an image, anywhere on the web, and hit "Post this image". It will open a new tab and autofill the **title**, **image link**, and add the URL to the **body** as "Source: URL". Try it here: https://lemmy.ca/post/1282303
+- Reorganizing popup:
     - I fixed the issue where the popup would still display a button after removing all instances from the list.
     - The number of default instances in the popup was reduced to 4
-  - General styling changes, wording improvements, and bugfixes
+- Added settings:
+  - You can now hide onboardining guides to make the interfaces less wordy
+- General styling changes, wording improvements, and bugfixes
 
 <br/>
 

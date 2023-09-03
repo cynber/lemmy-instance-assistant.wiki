@@ -27,7 +27,10 @@ For the most up to date information, see the [issues](https://github.com/cynber/
 
 Cool new updates being discussed
 - Account switcher & ability to save login info to extension
-- Reddit migrator tool, similar to mobile site tool in Voyager frontend
+- Reddit migrator tools
+  - multireddit input should convert subscriptions to official Threadiverse replacements, or large related communities
+  - embeds on Subreddit sidebars to search for similar community
+  - button on post pages to cross-post to home instance
 - Prepping for Firefox Mobile app, now that they are [opening mobile up to all extensions](https://blog.mozilla.org/addons/2023/08/10/prepare-your-firefox-desktop-extension-for-the-upcoming-android-release/)!
 - Keyboard hotkeys, possibly collaborating with someone that already implemented something similar
 

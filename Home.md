@@ -1,4 +1,7 @@
 # Changes with v1.2.5:
+- **Redirect users to your home instance**: When on a user page, you can now open the page on your home instance, so that it's easy to send a message
+
+# Changes with v1.2.5:
 - **Redirect posts to your home instance!**: Post pages now have a redirect button that will find the same post on your home instance(1)
 - **Posts related to this webpage** buttons in the extension popup
   - **Make a post**: You can now create a post from any webpage! Click the 'Make a Post' button in the extension popup or sidebar to generate a draft post with autofilled title, URL, and body contents. Afterwards, just select a community and hit post. (This currently works for both Lemmy & Kbin, but custom frontends are untested while they develop). Try it here: https://lemmy.ca/post/4478560

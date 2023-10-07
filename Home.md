@@ -1,4 +1,4 @@
-# Changes with v1.2.5:
+# Changes with v1.2.6:
 - **Redirect users to your home instance**: When on a user page, you can now open the page on your home instance, so that it's easy to send a message
 
 # Changes with v1.2.5:
